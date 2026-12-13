@@ -71,3 +71,4 @@
     - [자바스크립트로 배우는 SCIP](books/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%A1%9C%20%EB%B0%B0%EC%9A%B0%EB%8A%94%20SICP/README.md)
     - [쏙쏙 들어오는 함수형 코딩](books/쏙쏙%20들어오는%20함수형%20코딩/README.md)
     - [리팩터링 2판](books/리팩터링%202판/README.md)
+    - [객체지향의 사실과 오해](books/객체지향의%20사실과%20오해/README.md)
